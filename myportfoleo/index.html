@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khalid | Frontend Developer</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#0a0a0f] text-white">
+
+  <!-- Navigation Bar -->
+  <nav class="fixed top-0 w-full z-50 glass border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <h2 class="text-2xl font-bold tracking-tight">Khalid<span class="text-cyan-400">.</span></h2>
+      <div class="hidden md:flex gap-8 text-sm font-medium">
+        <a href="#about" class="hover:text-cyan-400 transition-colors">About</a>
+        <a href="#projects" class="hover:text-cyan-400 transition-colors">Projects</a>
+        <a href="#contact" class="hover:text-cyan-400 transition-colors">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-bg min-h-screen flex items-center relative pt-16">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      
+      <!-- Left: Text -->
+      <div class="space-y-8">
+        <div class="inline-block px-5 py-2 bg-white/5 border border-white/10 rounded-full text-sm tracking-widest text-cyan-300">
+          AVAILABLE FOR FREELANCE
+        </div>
+        
+        <h1 class="text-6xl md:text-7xl font-bold leading-none tracking-tighter">
+          Hi, I'm <span class="bg-gradient-to-r from-cyan-400 via-emerald-400 to-violet-400 bg-clip-text text-transparent">Khalid</span>
+        </h1>
+        
+        <p class="text-3xl md:text-4xl text-gray-300 font-light terminal-line">
+          Frontend Web Developer
+        </p>
+        
+        <p class="text-lg text-gray-400 max-w-lg">
+          I build fast, beautiful, and interactive web experiences using modern technologies.
+        </p>
+       
+        <div class="flex gap-4 pt-4">
+          <a href="#projects" class="px-8 py-4 bg-gradient-to-r from-cyan-500 to-emerald-500 hover:brightness-110 rounded-2xl font-semibold text-lg transition-all duration-300 flex items-center gap-3 shadow-lg shadow-cyan-500/30">
+            <i class="fas fa-rocket"></i> View My Projects
+          </a>
+          <a href="#contact" class="px-8 py-4 border border-white/30 hover:border-cyan-400 rounded-2xl font-semibold text-lg transition-all duration-300">
+            Get In Touch
+          </a>
+        </div>
+
+        <div class="flex gap-6 pt-6 text-3xl">
+          <a href="#" class="hover:text-cyan-400 transition-colors"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="hover:text-cyan-400 transition-colors"><i class="fab fa-github"></i></a>
+          <a href="#" class="hover:text-cyan-400 transition-colors"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <!-- Right: Your Photo -->
+      <div class="flex justify-center md:justify-end">
+        <div class="relative">
+          <!-- Glowing animated border -->
+          <div class="absolute -inset-8 bg-gradient-to-r from-cyan-400 via-emerald-400 to-violet-400 rounded-[3rem] opacity-20 blur-3xl animate-pulse"></div>
+          
+          
+          
+          <img src="pic.jpeg" 
+               alt="Khalid - Frontend Developer"
+               class="w-96 h-96 object-cover rounded-3xl shadow-2xl border-4 border-white/10 relative z-10 profile-pic">
+          
+          <div class="absolute inset-0 border border-cyan-400/30 rounded-3xl pointer-events-none"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center">
+      <div class="text-xs tracking-[3px] mb-3 text-gray-400">SCROLL TO EXPLORE</div>
+      <div class="w-5 h-9 border-2 border-white/40 rounded-full flex justify-center pt-2">
+        <div class="w-1 h-2 bg-cyan-400 rounded-full animate-scroll"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-28 bg-[#0a0a0f]">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center mb-20 tracking-tight">About Me</h2>
+      
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div class="space-y-8 text-lg text-gray-300">
+          <p>I'm a passionate Frontend Developer who loves turning ideas into smooth, pixel-perfect digital experiences.</p>
+          <p>I specialize in React, Next.js, Tailwind, TypeScript, and animations. I focus on performance, accessibility, and delightful user interfaces.</p>
+          
+          <div>
+            <h3 class="text-cyan-400 font-semibold mb-6 text-xl">Tech Stack</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+              
+              <div class="glass px-6 py-5 rounded-2xl text-center">Tailwind CSS</div>
+              
+              <div class="glass px-6 py-5 rounded-2xl text-center">Framer Motion</div>
+              <div class="glass px-6 py-5 rounded-2xl text-center">JavaScript</div>
+              <div class="glass px-6 py-5 rounded-2xl text-center">Three.js</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="code-bg p-10 rounded-3xl text-emerald-300/90 font-mono text-base leading-relaxed border border-white/5">
+          <pre>const developer = {<br>
+  name: "Khalid",<br>
+  role: "Frontend Engineer",<br>
+  location: "Rawalpindi, Pakistan",<br>
+  passion: "Beautiful &amp; performant UIs",<br>
+  currently: "Building amazing things ✨"<br>
+};</pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== PROJECTS SECTION ( Amazon Clone + Tic Tac Toe) ====================== -->
+  <section id="projects" class="py-28 bg-[#0a0a0f]">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-5xl font-bold tracking-tight mb-4">Featured Projects</h2>
+        <p class="text-gray-400 text-lg">Here are some of the projects I have built as a Frontend Developer</p>
+      </div>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Amazon Clone -->
+        <div class="group glass rounded-3xl overflow-hidden hover:scale-[1.03] transition-all duration-500 border border-white/5">
+          <div class="h-64 bg-gradient-to-br from-orange-500 to-amber-600 flex items-center justify-center relative overflow-hidden">
+            <span class="text-8xl drop-shadow-2xl">📦</span>
+            <div class="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition-all"></div>
+            <div class="absolute top-4 right-4 bg-black/70 text-white text-xs px-3 py-1 rounded-full font-medium">Clone</div>
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-semibold mb-3">Amazon Clone</h3>
+            <p class="text-gray-400 mb-6 line-clamp-3">
+              A fully responsive Amazon clone with product listing, search functionality, cart system, and beautiful UI. Built with modern frontend technologies.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-8">
+              <span class="text-xs bg-white/10 hover:bg-white/20 px-4 py-1.5 rounded-full transition-colors">React</span>
+              <span class="text-xs bg-white/10 hover:bg-white/20 px-4 py-1.5 rounded-full transition-colors">Tailwind CSS</span>
+              <span class="text-xs bg-white/10 hover:bg-white/20 px-4 py-1.5 rounded-full transition-colors">JavaScript</span>
+            </div>
+            <div class="flex gap-5">
+              <a href="#" target="_blank" class="flex items-center gap-2 text-cyan-400 hover:text-cyan-300 font-medium text-sm">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+              <a href="#" target="_blank" class="flex items-center gap-2 text-cyan-400 hover:text-cyan-300 font-medium text-sm">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tic Tac Toe Game -->
+        <div class="group glass rounded-3xl overflow-hidden hover:scale-[1.03] transition-all duration-500 border border-white/5">
+          <div class="h-64 bg-gradient-to-br from-emerald-500 to-cyan-600 flex items-center justify-center relative overflow-hidden">
+            <span class="text-8xl drop-shadow-2xl">❌⭕</span>
+            <div class="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition-all"></div>
+            <div class="absolute top-4 right-4 bg-black/70 text-white text-xs px-3 py-1 rounded-full font-medium">Game</div>
+          </div>
+          <div class="p-8">
+            <h3 class="text-2xl font-semibold mb-3">Tic Tac Toe Game</h3>
+            <p class="text-gray-400 mb-6 line-clamp-3">
+              Interactive Tic Tac Toe game with smooth animations, score tracking, dark mode, and unbeatable AI opponent. Fully responsive design.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-8">
+              <span class="text-xs bg-white/10 hover:bg-white/20 px-4 py-1.5 rounded-full transition-colors">HTML</span>
+              <span class="text-xs bg-white/10 hover:bg-white/20 px-4 py-1.5 rounded-full transition-colors">CSS</span>
+              <span class="text-xs bg-white/10 hover:bg-white/20 px-4 py-1.5 rounded-full transition-colors">JavaScript</span>
+            </div>
+            <div class="flex gap-5">
+              <a href="#" target="_blank" class="flex items-center gap-2 text-cyan-400 hover:text-cyan-300 font-medium text-sm">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+              <a href="#" target="_blank" class="flex items-center gap-2 text-cyan-400 hover:text-cyan-300 font-medium text-sm">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-16">
+        <a href="#" class="inline-flex items-center gap-3 text-cyan-400 hover:text-white font-medium text-lg transition-colors">
+          View All Projects 
+          <span class="text-2xl leading-none">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-24 bg-[#0a0a0f]">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-5xl font-bold mb-8">Let's Build Something Amazing</h2>
+      <p class="text-2xl text-gray-400 mb-12">Currently available for freelance & full-time opportunities</p>
+      <a href="mailto:your.email@example.com" 
+         class="inline-flex items-center gap-4 text-3xl border-b-2 border-emerald-400 pb-2 hover:text-emerald-400 transition-colors">
+        Say Hello <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+  </section>
+
+  <footer class="py-12 text-center text-gray-500 border-t border-white/10">
+    © 2026 Khalid • Crafted with passion
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
